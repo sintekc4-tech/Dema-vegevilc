@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o dima.zip -d project
+      - run: unzip -o "$(ls *.zip | head -n 1)" -d project
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
